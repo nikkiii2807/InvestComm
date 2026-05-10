@@ -1,0 +1,13 @@
+# Apollo Financial Ops Platform — Python dependencies
+streamlit>=1.32.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+plotly>=5.18.0
+python-docx>=1.1.0
+pdfplumber>=0.10.0       # used by pcap-recon skill scripts
+xlsxwriter>=3.1.0        # for richer Excel exports
+PyPDF2>=3.0.0            # alternate PDF backend if needed
+
+# Optional / for future deploy
+# gunicorn                # if wrapping behind a process manager
+# msal                    # for Azure AD SSO when deploying internally
